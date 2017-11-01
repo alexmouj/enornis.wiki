@@ -5,10 +5,15 @@
 **enornis** – is a modular concept of flying wind generator (Airborne Wind Energy generator). 
 
 The task to obtain energy of high-altitude wind is divided into components: 
+
 **Lifter** Raises and holds the system at a certain height. 
+
 **Catcher** Transforms wind energy into a convenient for transmission. 
+
 **Transmitter** Transfers energy to the ground. 
+
 **Converter** Converts energy to electricity. 
+
 ![modules](https://i2.wp.com/www.enornis.com/wp-content/uploads/2017/09/%D0%9C%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%D0%BD%D0%B0%D1%8F-%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C-2-1.png?resize=300%2C300)
 
 Separation of the system into physically independent components allows for a fundamentally new approach: 
