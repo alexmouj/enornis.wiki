@@ -26,10 +26,10 @@ Separation of the system into physically independent components allows for a fun
 Each module has an input and output data, for example for Lifter input is mass to hold and output is construction of Lifter. Therefor, despite of it material nature in compare with programm, to AWE system can be implemented the same way
 of design like in Object Oriented Programmimg. 
 
-First phaze of the project is to make an web application with online calulations of parameters needed to design each module of оf AWE-generator. With it help engineers can become a real view of tasks and work in right way with design.
+The task is to make an web application with online calulations of parameters needed to design each module оf AWE-generator. With it help engineers can become a real view of tasks, work in right way with design and make his own material module or AWE-system compleatly. Finally inventors can use a set with the best modules and implement it for his own commercial project with an open licence.
 
 Because of this first only JavaScript to work on client site is used. Next step will be using of AJAX, if it needed.
 Also is planed to dived programm into modules like material one and make an interface with each other in form of XML.
 
-Really is not a pure Open Source Software but Open Source Hardware and it's more complicated to organize a teamwork,
+Really is not a pure Open Source Software but much more, Open Source Hardware and it's more complicated to organize a teamwork,
 but it's a good challenge!
