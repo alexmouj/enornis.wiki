@@ -2,7 +2,8 @@
 
 **Welcome to the enornis wiki!**
 
-**enornis** – is a modular concept of flying wind generator (Airborne Wind Energy generator). 
+**enornis** – is a modular concept of flying wind generator (Airborne Wind Energy generator) licensed under a [ Creative Commons Attribution-ShareAlike 4.0 International License.](https://creativecommons.org/licenses/by-sa/4.0/).
+![](https://i.creativecommons.org/l/by-sa/4.0/88x31.png)
 
 The task to obtain energy of high-altitude wind is divided into components: 
 
